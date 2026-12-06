@@ -40,4 +40,4 @@ fi
 echo "Forecast accuracy is: $accuracy ($accuracy_range)"
 
 record=$(echo -e "$year\t$month\t$day\t$hour\t$min\t$yesterday_fc\t$accuracy\t$accuracy_range\tF")
-echo "$record" >> /home/project/rx_poc.log
+echo "$record" >> /home/project/historical_fc_accuracy.tsv
